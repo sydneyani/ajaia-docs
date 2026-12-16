@@ -1,0 +1,22 @@
+# One-click Render deploy on the FREE instance type (no payment needed).
+# The free type has no persistent disk, so SQLite lives in /tmp/data:
+# data survives normal use but resets to the demo seed when the instance
+# restarts or spins down. For durable data, switch plan to "starter",
+# add a disk mounted at /var/data, and set DATA_DIR=/var/data.
+services:
+  - type: web
+    name: ajaia-docs
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATA_DIR
+        value: /tmp/data
+      - key: COOKIE_SECURE
+        value: "1"

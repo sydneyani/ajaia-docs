@@ -1,0 +1,4 @@
+# Sydney's walkthrough video
+# Paste the 3–5 minute walkthrough URL on the line below.
+
+VIDEO_URL=

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-server/
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+.env
+.DS_Store
+npm-debug.log*
+vite.config.js.timestamp-*
+vite.config.d.ts
+*.tsbuildinfo

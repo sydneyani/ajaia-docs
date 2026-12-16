@@ -1,0 +1,6 @@
+Field notes
+
+The plain text importer keeps paragraphs and line breaks.
+
+Second paragraph, still plain.
+This line stays in the same paragraph.
