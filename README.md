@@ -77,7 +77,7 @@ No API keys or paid services are required.
 
 | What | Link |
 | --- | --- |
-| Live app | [LIVE_URL_PENDING] (deploy from `render.yaml` on Render's free plan) |
+| Live app | https://ajaia-docs-wlaj.onrender.com (Render, free plan) |
 | Source repo | https://github.com/sydneyani/ajaia-docs |
 | Walkthrough video | https://drive.google.com/file/d/1gKVSe_Njx_TQrpp6cxc4qFbwHbpn1uUz/view |
 | Submission folder | https://drive.google.com/drive/folders/1adTAN55jYWFxM5VF2X2Q1rsQyd_0KqPD |
