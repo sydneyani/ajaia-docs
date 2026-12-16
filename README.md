@@ -73,13 +73,14 @@ Vitest and Supertest cover document create/read/update/delete and rich-text pers
 
 No API keys or paid services are required.
 
-## Live Deployment URL
+## Links
 
-**Live URL:** Not deployed from this workspace. Deploy with `render.yaml` or the `Dockerfile`, then replace this line with the public URL.
-
-```text
-https://YOUR-SERVICE.onrender.com
-```
+| What | Link |
+| --- | --- |
+| Live app | [LIVE_URL_PENDING] (deploy from `render.yaml` on Render's free plan) |
+| Source repo | https://github.com/sydneyani/ajaia-docs |
+| Walkthrough video | https://drive.google.com/file/d/1gKVSe_Njx_TQrpp6cxc4qFbwHbpn1uUz/view |
+| Submission folder | https://drive.google.com/drive/folders/1adTAN55jYWFxM5VF2X2Q1rsQyd_0KqPD |
 
 ## Project layout
 

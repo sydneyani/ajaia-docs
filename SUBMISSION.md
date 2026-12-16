@@ -50,19 +50,25 @@ Supported uploads: `.txt`, `.md`, `.docx`, maximum 5 MB. Samples are in `samples
 
 ## Live URL
 
-Not deployed from the build environment. Put the public URL here after deploying with `render.yaml` or the `Dockerfile`.
-
 ```text
-LIVE_URL=
+LIVE_URL=[LIVE_URL_PENDING]
 ```
+
+Deploy target: Render free web service from `render.yaml` (repo: https://github.com/sydneyani/ajaia-docs). The free plan has no persistent disk, so the database resets to the demo seed when the instance restarts.
 
 ## Walkthrough video
 
 Sydney’s 3–5 minute video URL goes in `walkthrough_video_url.txt`.
 
 ```text
-VIDEO_URL=
+VIDEO_URL=https://drive.google.com/file/d/1gKVSe_Njx_TQrpp6cxc4qFbwHbpn1uUz/view
 ```
+
+## Links
+
+- Source repo: https://github.com/sydneyani/ajaia-docs
+- Walkthrough video (4:46, narrated with ElevenLabs text-to-speech): https://drive.google.com/file/d/1gKVSe_Njx_TQrpp6cxc4qFbwHbpn1uUz/view
+- Google Drive submission folder: https://drive.google.com/drive/folders/1adTAN55jYWFxM5VF2X2Q1rsQyd_0KqPD
 
 ## Suggested click-through
 

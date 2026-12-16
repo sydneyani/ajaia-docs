@@ -37,3 +37,7 @@ A few places that paid off:
 - `npm run build && npm start` — the same server a host would run, then the flows in a browser: Sydney’s library, editing until the status reads saved, sharing, upload, and Maya’s view-only document.
 
 The browser pass is what caught anything the API tests cannot see: whether “Owned by me” and “Shared with me” are actually obvious, whether a viewer’s toolbar is locked, and whether the save status is readable without hunting.
+
+## Walkthrough narration
+
+I was traveling during the assignment window, so the walkthrough video's voiceover was generated with ElevenLabs text-to-speech (a stock voice), and the video was assembled with ffmpeg from the recorded browser pass, the screenshots, and summary slides. The narration says this at the start and the end of the video.
