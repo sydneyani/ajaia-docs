@@ -51,10 +51,10 @@ Supported uploads: `.txt`, `.md`, `.docx`, maximum 5 MB. Samples are in `samples
 ## Live URL
 
 ```text
-LIVE_URL=[LIVE_URL_PENDING]
+LIVE_URL=https://ajaia-docs-wlaj.onrender.com
 ```
 
-Deploy target: Render free web service from `render.yaml` (repo: https://github.com/sydneyani/ajaia-docs). The free plan has no persistent disk, so the database resets to the demo seed when the instance restarts.
+Deployed: Render free web service, built from the repo's `Dockerfile` (repo: https://github.com/sydneyani/ajaia-docs). The free plan has no persistent disk, so the database resets to the demo seed when the instance restarts.
 
 ## Walkthrough video
 
